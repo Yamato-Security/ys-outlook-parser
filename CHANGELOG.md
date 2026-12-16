@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (Unreleased)
+## 1.0.0 - 2026-12-16
 
 First version of Yamato Security's Outlook parser, of four crates: a fork of
 [microsoft/outlook-pst-rs](https://github.com/microsoft/outlook-pst-rs)'s `outlook-pst` 1.2.0 and
